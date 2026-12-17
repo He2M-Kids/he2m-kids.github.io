@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>He2M | Screen-free kids activities & beginner fitness for busy families</title>
-<meta name="description" content="He2M is a family-made brand: screen-free activities and journals for kids, simple beginner workouts for grown-ups, and easy ways to move together as a family.">
+<title>He2M | Small habits. Happy families.</title>
+<meta name="description" content="He2M is a family-made brand: screen-free activities for kids, simple beginner workouts for grown-ups, and easy ways to move together as a family.">
 <link rel="icon" href="/assets/favicon.png">
 <meta property="og:title" content="He2M — Small habits. Happy families.">
 <meta property="og:description" content="Screen-free ideas for kids, beginner workouts for parents, and family activities you can start today.">
@@ -161,16 +161,34 @@ footer .fb img{width:44px}
 .legal{max-width:1120px;margin:30px auto 0;padding:18px 20px 0;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#8d96ad}
 @media(max-width:760px){footer .wrap{grid-template-columns:1fr 1fr}}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+
+.pagehead{position:relative;padding:56px 0 10px}body{overflow-x:hidden}.pagehead .blob{opacity:.3}section{position:relative;z-index:1}
+.pagehead h1{font-size:clamp(34px,5vw,54px);font-weight:900;letter-spacing:-.02em;margin:14px 0 12px}
+.pagehead p{font-size:18px;color:var(--muted);max-width:640px;margin:0}
+.crumb{font-size:14px;color:var(--muted);text-decoration:none;font-weight:600}
+.worlds{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.world{border-radius:28px;padding:30px 26px;text-decoration:none;display:flex;flex-direction:column;gap:12px;min-height:340px;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.world:hover{transform:translateY(-6px);box-shadow:0 24px 40px -18px rgba(0,0,0,.35)}
+.world .em{font-size:44px}
+.world h3{font-size:28px;font-weight:900}
+.world p{margin:0;opacity:.92}
+.world .go{margin-top:auto;font-weight:800;display:inline-flex;gap:6px;align-items:center;background:rgba(255,255,255,.18);padding:10px 16px;border-radius:12px;align-self:flex-start}
+.famw{background:linear-gradient(150deg,#ffc23d,#f28a2b);color:#2a1a05}
+.famw .go{background:rgba(255,255,255,.4)}
+.world .sub{font-size:14px;opacity:.85}
+.world .sub a{color:inherit}
+@media(max-width:900px){.worlds{grid-template-columns:1fr}.world{min-height:0}}
+.nav-on{background:#fff!important;color:var(--ink)!important}
+.nextpages{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.np{display:flex;justify-content:space-between;align-items:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;font-weight:800}
+@media(max-width:700px){.nextpages{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
 <nav><div class="wrap">
   <a class="brand" href="/"><img src="/assets/he2m.png" alt="He2M logo"><span>He<span class="g2">2</span>M</span></a>
-  <div class="links"><a href="#kids">Kids</a><a href="#fit">Fitness</a><a href="#family">Family</a><a href="#videos">Videos</a><a href="#about">About</a></div>
-</div></nav>
-
-<header class="hero">
+  <div class="links"><a href="/" class="nav-on">Home</a><a href="/kids/ideas">Kids</a><a href="/fit/workout">Fitness</a><a href="/family">Family</a><a href="/#about">About</a></div>
+</div></nav><header class="hero">
   <div class="blob b1"></div><div class="blob b2"></div>
   <div class="wrap">
     <div>
@@ -178,9 +196,9 @@ footer .fb img{width:44px}
       <h1>Small habits.<br><span class="g2">Happy families.</span></h1>
       <p class="lead">He2M is made by a real family for busy families: screen-free activities and journals for kids, simple beginner workouts for grown-ups, and easy ways to move together at home.</p>
       <div class="btns">
-        <a class="btn teal" href="#kids">For kids →</a>
-        <a class="btn or" href="#fit">Start moving →</a>
-        <a class="btn ghost" href="#family">Do it together</a>
+        <a class="btn teal" href="/kids/ideas">For kids →</a>
+        <a class="btn or" href="/fit/workout">Start moving →</a>
+        <a class="btn ghost" href="/family">Do it together</a>
       </div>
     </div>
     <img class="hero-logo" src="/assets/he2m.png" alt="He2M">
@@ -195,7 +213,18 @@ footer .fb img{width:44px}
   </div>
 </header>
 
-<section style="padding-top:30px">
+
+<section style="padding-top:30px" id="worlds">
+  <div class="wrap">
+    <div class="sec-head reveal"><div><span class="tag" style="color:var(--teal-d)">Explore</span><h2>Choose where to start</h2><p>Three simple worlds, one family. Each has its own page full of free ideas.</p></div></div>
+    <div class="worlds">
+      <a class="world kidsb reveal" href="/kids/ideas"><div class="em">🎨</div><h3>For Kids</h3><p>18 screen-free activities sorted by age, tips for parents, and our draw-and-write journal.</p><span class="sub">Ages 3–10</span><span class="go">Explore kids ideas →</span></a>
+      <a class="world fitb reveal" href="/fit/workout"><div class="em">💪</div><h3>For <span class="ac">Grown-ups</span></h3><p>A guided 10-minute beginner workout with a built-in timer, plus 34 exercise guides.</p><span class="sub">No gym needed</span><span class="go">Start the workout →</span></a>
+      <a class="world famw reveal" href="/family"><div class="em">👨‍👩‍👧‍👦</div><h3>Together</h3><p>Playful moves for parents and kids, a 7-day family challenge, and easy after-play snacks.</p><span class="sub">The whole family</span><span class="go">Move together →</span></a>
+    </div>
+  </div>
+</section>
+<section style="padding-top:10px">
   <div class="wrap brands reveal">
     <a class="bcard kidsb" href="/kids/">
       <img class="lg" src="/assets/kids.png" alt="He2M Kids">
@@ -209,117 +238,6 @@ footer .fb img{width:44px}
       <ul><li>34 beginner moves with step-by-step cues</li><li>30-second videos with perfect form</li><li>Home and gym, no experience needed</li></ul>
       <span class="go">Visit He2M Fit →</span>
     </a>
-  </div>
-</section>
-
-<!-- KIDS -->
-<section id="kids">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><span class="tag" style="color:var(--teal-d)">He2M Kids</span><h2>Screen-free ideas by age</h2><p>Quick activities that need little more than paper, a pencil and a bit of curiosity. Pick your child's age and try one today.</p></div>
-      <a class="more" style="color:var(--teal-d)" href="/kids/">More kids ideas →</a>
-    </div>
-    <div class="tabs reveal" id="ageTabs">
-      <button class="on" data-age="a">Ages 3–5</button><button data-age="b">Ages 6–8</button><button data-age="c">Ages 9–10</button>
-    </div>
-    <div class="acts reveal" id="acts"></div>
-
-    <div class="split">
-      <div class="card tips reveal">
-        <span class="tag" style="color:var(--teal-d)">For parents</span>
-        <h3 style="font-size:22px;margin-top:6px">5 ways to make screen-free time stick</h3>
-        <ol>
-          <li><b>Set up a "yes" corner.</b> Keep paper, crayons and a few books where kids can reach them without asking.</li>
-          <li><b>Swap, don't ban.</b> Replace one screen slot a day, like after school, with a 15-minute activity.</li>
-          <li><b>Do the first five minutes together.</b> Kids keep going once they've started with you.</li>
-          <li><b>Display their work.</b> A fridge gallery tells them their ideas matter.</li>
-          <li><b>Keep a journal habit.</b> One drawing and one sentence a day builds writing and memory skills.</li>
-        </ol>
-      </div>
-      <div class="card reveal">
-        <span class="tag" style="color:var(--teal-d)">Our book</span>
-        <div class="book" style="margin-top:12px">
-          <img src="/assets/kids-book.jpg" alt="My Year in Pictures & Words journal cover">
-          <div><h4>My Year in Pictures &amp; Words</h4><p>A draw-and-write memory journal kids fill in all year long. Ages 5–7.</p>
-          <a class="mini" style="background:var(--teal);color:#fff" href="https://www.amazon.com/dp/B0HV8GXX45" target="_blank" rel="noopener">Get it on Amazon →</a></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FIT -->
-<section id="fit" class="dark">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><span class="tag" style="color:var(--or)">He2M Fit</span><h2>Your first 10-minute workout</h2><p>Six beginner moves, no equipment. Do each move for 40 seconds, rest 20 seconds, and repeat the circuit twice. Tap any move to see how it's done.</p></div>
-      <a class="more" style="color:var(--or)" href="/fit/">All 34 exercises →</a>
-    </div>
-    <div class="workout">
-      <div class="card reveal">
-        <div class="moves" id="moves"></div>
-      </div>
-      <div class="card timer reveal">
-        <div class="ring" id="ring"><div><span><b id="tnum">40</b><small id="tphase">ready</small></span></div></div>
-        <div id="tlabel">Press start when you're ready</div>
-        <div style="display:flex;gap:8px"><button id="tstart">Start</button><button class="sec" id="treset">Reset</button></div>
-        <small class="muted">Round <span id="tround">1</span>/2 · Move <span id="tmove">1</span>/6</small>
-      </div>
-    </div>
-    <div class="rules">
-      <div class="card reveal"><h4>🐢 Start slow</h4><p class="muted">Good form beats speed. If a move feels hard, use the easier version shown in its guide.</p></div>
-      <div class="card reveal"><h4>📅 3 days a week</h4><p class="muted">Consistency wins. Three short sessions a week build a habit faster than one long one.</p></div>
-      <div class="card reveal"><h4>📖 Want a full plan?</h4><p class="muted">Our book, <b style="color:#fff">The Beginner's 12-Week Fitness Plan</b>, is coming soon to Amazon.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- FAMILY -->
-<section id="family">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><span class="tag" style="color:var(--or-d)">Better together</span><h2>Move as a family</h2><p>Kids copy what they see. These playful moves work for parents and kids side by side, in the living room or the park.</p></div>
-    </div>
-    <div class="fam reveal">
-      <div class="fm"><div class="e">🐻</div><h4>Bear crawl race</h4><p>Hands and feet on the floor, hips up. Race across the room and back.</p></div>
-      <div class="fm"><div class="e">🐸</div><h4>Frog jumps</h4><p>Squat low, then jump forward. Count 10 jumps together.</p></div>
-      <div class="fm"><div class="e">🪞</div><h4>Mirror me</h4><p>One person leads slow moves, the other copies. Switch every minute.</p></div>
-      <div class="fm"><div class="e">🧱</div><h4>Wall sit chat</h4><p>Sit against a wall and tell each other about your day. Who lasts longest?</p></div>
-      <div class="fm"><div class="e">🎵</div><h4>Freeze dance</h4><p>Dance to one song. When the music stops, everyone freezes like a statue.</p></div>
-    </div>
-
-    <div class="challenge">
-      <div class="card reveal">
-        <span class="tag" style="color:var(--teal-d)">This week's challenge</span>
-        <h3 style="font-size:22px;margin-top:6px">7 days, 10 minutes, together</h3>
-        <p style="color:var(--muted);margin:8px 0 0">Do one family move or the 10-minute workout every day. Tap a day when you finish it. Your progress is saved on this device.</p>
-        <div class="days" id="days"></div>
-        <div class="bar"><i id="barfill"></i></div>
-        <p id="cmsg" style="font-weight:700;margin:10px 0 0"></p>
-      </div>
-      <div class="card reveal">
-        <span class="tag" style="color:var(--or-d)">Fuel for the family</span>
-        <h3 style="font-size:22px;margin-top:6px">After-play snacks kids actually eat</h3>
-        <div class="snacks">
-          <div class="snack"><b>🍌 Banana "sushi"</b>Peanut butter on a banana, rolled in oats, sliced into coins.</div>
-          <div class="snack"><b>🥣 Yogurt parfait</b>Greek yogurt, berries and a spoon of granola in a clear cup.</div>
-          <div class="snack"><b>🥚 Egg muffins</b>Whisked eggs and chopped veggies baked in a muffin tin.</div>
-          <div class="snack"><b>🍎 Apple "cookies"</b>Apple rings topped with nut butter and raisins.</div>
-        </div>
-        <p style="color:var(--muted);font-size:13px;margin:12px 0 0">Check for allergies first, and adapt to what your family enjoys.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- VIDEOS -->
-<section id="videos" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><span class="tag" style="color:var(--or-d)">On YouTube</span><h2>Latest 30-second guides</h2><p>A new beginner exercise every day. Subscribe so you never miss one.</p></div>
-      <a class="btn or" href="https://www.youtube.com/@he2mfit?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe</a>
-    </div>
-    <div class="vids reveal" id="vids"></div>
   </div>
 </section>
 
@@ -346,60 +264,14 @@ footer .fb img{width:44px}
   <div class="wrap">
     <div><div class="fb"><img src="/assets/he2m.png" alt=""><span>He<span class="g2">2</span>M</span></div><p style="font-size:15px;margin-top:12px">Small habits. Happy families.</p></div>
     <div><h5>Brands</h5><a href="/kids/">He2M Kids</a><a href="/fit/">He2M Fit</a></div>
-    <div><h5>Explore</h5><a href="#kids">Kids activities</a><a href="#fit">10-minute workout</a><a href="#family">Family moves</a><a href="#videos">Videos</a></div>
+    <div><h5>Explore</h5><a href="/kids/ideas">Kids activities</a><a href="/fit/workout">10-minute workout</a><a href="/family">Family moves</a><a href="/fit/">Exercise library</a></div>
     <div><h5>Follow</h5><a href="https://www.youtube.com/@he2mfit" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/he2m_kids/" target="_blank" rel="noopener">Instagram</a><a href="https://www.pinterest.com/he2mkids/" target="_blank" rel="noopener">Pinterest</a></div>
   </div>
   <div class="legal">© <span id="yr"></span> He2M. Fitness content is general information for healthy adults, not medical advice. Check with a doctor before starting a new exercise program. Always supervise children during activities. As an Amazon Associate we may earn from qualifying purchases.</div>
-</footer>
-
-<script>
+</footer><script>
 document.getElementById('yr').textContent=new Date().getFullYear();
-// kids activities
-const A={a:[
- ['🎨','Color hunt','Pick a color and find 5 things in the house that match it. Draw your favorite.','10 min','Colors'],
- ['🧻','Paper-roll animals','Turn empty paper rolls into a zoo with crayons, tape and paper ears.','20 min','Crafts'],
- ['🫧','Sink or float','Fill a bowl with water and guess which toys will float before testing.','15 min','Science'],
- ['🧸','Teddy picnic','Set up a pretend picnic and count snacks out loud for each guest.','15 min','Counting'],
- ['🖐️','Hand-print art','Trace hands on paper and turn each finger into a little character.','10 min','Drawing'],
- ['🎶','Shaker band','Fill a closed bottle with rice and make music to a favorite song.','10 min','Music']],
-b:[
- ['📓','Daily drawing journal','Draw one thing from today and write one sentence about it.','10 min','Writing'],
- ['🗺️','Treasure map','Hide a toy, draw a map with clues, and let someone find it.','25 min','Logic'],
- ['🌱','Grow a bean','Put a bean on wet cotton in a jar and draw it every day for a week.','5 min/day','Science'],
- ['🏗️','Cup tower','Build the tallest tower possible from paper cups and index cards.','20 min','Building'],
- ['✂️','Comic strip','Fold paper into 4 boxes and tell a short story in pictures.','20 min','Story'],
- ['🧮','Shop game','Price toys with sticky notes and pay with paper coins.','20 min','Math']],
-c:[
- ['📰','Family newspaper','Write a one-page paper with news, a joke and an interview with a parent.','40 min','Writing'],
- ['🧪','Kitchen volcano','Baking soda plus vinegar in a cup. Predict, test and note results.','20 min','Science'],
- ['♟️','Invent a board game','Design a board, rules and pieces, then teach it to the family.','45 min','Creativity'],
- ['🪁','Paper airplane lab','Fold three designs and measure which flies farthest.','30 min','Engineering'],
- ['🍳','Junior chef','Read a simple recipe and make a snack with an adult helper.','30 min','Life skills'],
- ['🔭','Night sky log','Look up for 10 minutes and sketch the moon shape each night.','10 min','Nature']]};
-const acts=document.getElementById('acts');
-function showAge(k){acts.innerHTML=A[k].map(([i,t,d,m,c])=>`<div class="act"><div class="ico">${i}</div><h4>${t}</h4><p>${d}</p><div class="meta"><span class="chip">${m}</span><span class="chip o">${c}</span></div></div>`).join('');}
-document.querySelectorAll('#ageTabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#ageTabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');showAge(b.dataset.age)});
-showAge('a');
-// workout
-const M=[['jack','Jumping Jacks','Warm up the whole body'],['squat','Bodyweight Squat','Legs & glutes'],['kneepush','Knee Push-Up','Chest & arms'],['bridge','Glute Bridge','Hips & lower back'],['plank','Plank','Core strength'],['hamstretch','Hamstring Stretch','Cool down']];
-document.getElementById('moves').innerHTML=M.map(([k,n,d],i)=>`<a class="move" href="/fit/${k}"><img src="/fit/img/${k}.jpg" alt="${n}" loading="lazy"><div><b>${i+1}. ${n}</b><small>${d}</small></div><span class="t">40s ↗</span></a>`).join('');
-let st={r:1,m:0,ph:'work',t:40,run:false},iv=null;
 const $=id=>document.getElementById(id);
-function draw(){const tot=st.ph==='work'?40:20;$('tnum').textContent=st.t;$('tphase').textContent=st.ph==='work'?'work':'rest';$('ring').style.setProperty('--p',((tot-st.t)/tot*100)+'%');$('ring').style.background=`conic-gradient(${st.ph==='work'?'#f26b2b':'#1fb3a0'} var(--p),rgba(255,255,255,.08) 0)`;$('tround').textContent=st.r;$('tmove').textContent=st.m+1;$('tlabel').textContent=st.ph==='work'?M[st.m][1]:'Rest · next: '+(M[st.m+1]?M[st.m+1][1]:(st.r<2?M[0][1]:'Done!'));}
-function tick(){st.t--;if(st.t<0){if(st.ph==='work'){st.ph='rest';st.t=20}else{st.ph='work';st.t=40;st.m++;if(st.m>=M.length){st.m=0;st.r++;if(st.r>2){stop();st={r:2,m:5,ph:'work',t:0,run:false};draw();$('tlabel').textContent='Workout complete! 🎉';return}}}}draw()}
-function stop(){clearInterval(iv);iv=null;$('tstart').textContent='Start'}
-$('tstart').onclick=()=>{if(iv){stop()}else{iv=setInterval(tick,1000);$('tstart').textContent='Pause'}};
-$('treset').onclick=()=>{stop();st={r:1,m:0,ph:'work',t:40};draw();$('tlabel').textContent="Press start when you're ready"};
-draw();$('tlabel').textContent="Press start when you're ready";
-// challenge
-const D=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];let done=[];
-try{done=JSON.parse(localStorage.getItem('he2m_week')||'[]')}catch(e){}
-function drawDays(){$('days').innerHTML=D.map((d,i)=>`<div class="day ${done.includes(i)?'done':''}" data-i="${i}"><b>${done.includes(i)?'✓':i+1}</b>${d}</div>`).join('');$('barfill').style.width=(done.length/7*100)+'%';$('cmsg').textContent=done.length===7?'Amazing! A full week together 🏆':done.length?done.length+' of 7 days done. Keep going!':'Tap a day to start.';document.querySelectorAll('.day').forEach(el=>el.onclick=()=>{const i=+el.dataset.i;done=done.includes(i)?done.filter(x=>x!==i):[...done,i];try{localStorage.setItem('he2m_week',JSON.stringify(done))}catch(e){}drawDays()})}
-drawDays();
-// videos
-const V=[['chairsquat','xy_5ob4VJpQ','Chair Squat'],['hamstretch','6g1FHYP8qO0','Hamstring Stretch'],['pushup','008cnoXHMbU','Push-Up'],['squat','TGdQ8XqqD-8','Bodyweight Squat'],['jack','BMocvP7wBXg','Jumping Jacks'],['plank','AhpTL7aBZGk','Plank']];
-$('vids').innerHTML=V.map(([k,id,n])=>`<a class="vid" href="https://www.youtube.com/shorts/${id}" target="_blank" rel="noopener"><img src="/fit/img/${k}.jpg" alt="${n}" loading="lazy"><div class="play">▶</div><span>${n}</span></a>`).join('');
-// reveal
+
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
