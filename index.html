@@ -182,12 +182,34 @@ footer .fb img{width:44px}
 .nextpages{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .np{display:flex;justify-content:space-between;align-items:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;font-weight:800}
 @media(max-width:700px){.nextpages{grid-template-columns:1fr}}
+
+.badges{display:flex;gap:22px;flex-wrap:wrap;margin-top:6px}
+.badge{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;width:132px}
+.badge img{width:132px;height:132px;transition:transform .25s;filter:drop-shadow(0 14px 20px rgba(15,23,48,.18))}
+.badge:hover img{transform:translateY(-6px) scale(1.05)}
+.badge b{font:800 16px Montserrat}.badge small{font-size:13px;color:var(--muted);margin-top:-6px}
+@media(max-width:860px){.hero-logo{max-width:170px!important}.hero{padding-top:30px!important}.hero p.lead{font-size:16px!important}.badges{justify-content:center;gap:10px}.badge{width:31%}.badge img{width:100%;height:auto}.badge b{font-size:14px}.badge small{font-size:11px}}
+.links a img{width:22px;height:22px;vertical-align:-6px;margin-right:5px}
+.shelf{position:relative}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 4px 18px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px 34px}
+.slide .cov{width:100%;aspect-ratio:8.5/11;border-radius:10px;box-shadow:0 22px 40px -12px rgba(0,0,0,.35);transform:rotate(-2deg);object-fit:cover}
+.ph{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;font:900 26px Montserrat;padding:20px;gap:8px}
+.slide h3{font-size:clamp(24px,3vw,34px);font-weight:900;margin:10px 0}
+.slide p{color:var(--muted);font-size:17px;margin:0 0 18px}
+.status{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:99px}
+.live{background:#e7f8f4;color:var(--teal-d)}.soon{background:#fff1ea;color:var(--or-d)}
+.arrows{display:flex;gap:10px;justify-content:center;align-items:center;margin-top:6px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;cursor:pointer}
+.sdots{display:flex;gap:8px}.sdots i{width:10px;height:10px;border-radius:50%;background:#d9d4c8;transition:all .2s}.sdots i.on{background:var(--teal);width:26px;border-radius:99px}
+@media(max-width:700px){.slide{grid-template-columns:1fr;text-align:center;padding:24px}.slide .cov{max-width:200px;margin:auto}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="brand" href="/"><img src="/assets/he2m.png" alt="He2M logo"><span>He<span class="g2">2</span>M</span></a>
-  <div class="links"><a href="/" class="nav-on">Home</a><a href="/kids/ideas">Kids</a><a href="/fit/workout">Fitness</a><a href="/family">Family</a><a href="/#about">About</a></div>
+  <div class="links"><a href="/" class="nav-on">Home</a><a href="/kids/ideas"><img src="/assets/badge_kids.png" alt="">Kids</a><a href="/fit/workout"><img src="/assets/badge_fit.png" alt="">Fit</a><a href="/family"><img src="/assets/badge_family.png" alt="">Family</a></div>
 </div></nav><header class="hero">
   <div class="blob b1"></div><div class="blob b2"></div>
   <div class="wrap">
@@ -195,11 +217,7 @@ footer .fb img{width:44px}
       <span class="eyebrow"><span class="dots"><i style="background:var(--teal)"></i><i style="background:var(--or)"></i><i style="background:var(--yel)"></i><i style="background:var(--blue)"></i></span>A family of brands</span>
       <h1>Small habits.<br><span class="g2">Happy families.</span></h1>
       <p class="lead">He2M is made by a real family for busy families: screen-free activities and journals for kids, simple beginner workouts for grown-ups, and easy ways to move together at home.</p>
-      <div class="btns">
-        <a class="btn teal" href="/kids/ideas">For kids →</a>
-        <a class="btn or" href="/fit/workout">Start moving →</a>
-        <a class="btn ghost" href="/family">Do it together</a>
-      </div>
+      <div class="badges"><a class="badge" href="/kids/ideas"><img src="/assets/badge_kids.png" alt="He2M Kids"><b>He2M Kids</b><small>Ages 3–10</small></a><a class="badge" href="/fit/workout"><img src="/assets/badge_fit.png" alt="He2M Fit"><b>He2M Fit</b><small>For grown-ups</small></a><a class="badge" href="/family"><img src="/assets/badge_family.png" alt="He2M Family"><b>He2M Family</b><small>Do it together</small></a></div>
     </div>
     <img class="hero-logo" src="/assets/he2m.png" alt="He2M">
   </div>
