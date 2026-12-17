@@ -182,13 +182,39 @@ footer .fb img{width:44px}
 .nextpages{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .np{display:flex;justify-content:space-between;align-items:center;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;font-weight:800}
 @media(max-width:700px){.nextpages{grid-template-columns:1fr}}
+
+.badges{display:flex;gap:22px;flex-wrap:wrap;margin-top:6px}
+.badge{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;width:132px}
+.badge img{width:132px;height:132px;transition:transform .25s;filter:drop-shadow(0 14px 20px rgba(15,23,48,.18))}
+.badge:hover img{transform:translateY(-6px) scale(1.05)}
+.badge b{font:800 16px Montserrat}.badge small{font-size:13px;color:var(--muted);margin-top:-6px}
+@media(max-width:860px){.hero-logo{max-width:170px!important}.hero{padding-top:30px!important}.hero p.lead{font-size:16px!important}.badges{justify-content:center;gap:10px}.badge{width:31%}.badge img{width:100%;height:auto}.badge b{font-size:14px}.badge small{font-size:11px}}
+.links a img{width:22px;height:22px;vertical-align:-6px;margin-right:5px}
+.shelf{position:relative}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 4px 18px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:28px;padding:30px 34px}
+.slide .cov{width:100%;aspect-ratio:8.5/11;border-radius:10px;box-shadow:0 22px 40px -12px rgba(0,0,0,.35);transform:rotate(-2deg);object-fit:cover}
+.ph{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;font:900 26px Montserrat;padding:20px;gap:8px}
+.slide h3{font-size:clamp(24px,3vw,34px);font-weight:900;margin:10px 0}
+.slide p{color:var(--muted);font-size:17px;margin:0 0 18px}
+.status{display:inline-block;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:99px}
+.live{background:#e7f8f4;color:var(--teal-d)}.soon{background:#fff1ea;color:var(--or-d)}
+.arrows{display:flex;gap:10px;justify-content:center;align-items:center;margin-top:6px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:20px;cursor:pointer}
+.sdots{display:flex;gap:8px}.sdots i{width:10px;height:10px;border-radius:50%;background:#d9d4c8;transition:all .2s}.sdots i.on{background:var(--teal);width:26px;border-radius:99px}
+@media(max-width:700px){.slide{grid-template-columns:1fr;text-align:center;padding:24px}.slide .cov{max-width:200px;margin:auto}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="brand" href="/"><img src="/assets/he2m.png" alt="He2M logo"><span>He<span class="g2">2</span>M</span></a>
-  <div class="links"><a href="/">Home</a><a href="/kids/ideas" class="nav-on">Kids</a><a href="/fit/workout">Fitness</a><a href="/family">Family</a><a href="/#about">About</a></div>
-</div></nav><header class="pagehead"><div class="blob b1"></div><div class="blob b2"></div><div class="wrap" style="position:relative;z-index:1"><a class="crumb" href="/">← He2M home</a><br><span class="tag" style="color:var(--teal-d);display:inline-block;margin-top:18px">He2M Kids</span><h1>Screen-free ideas by age</h1><p>Quick activities that need little more than paper, a pencil and a bit of curiosity. Pick your child's age and try one today.</p></div></header><!-- KIDS -->
+  <div class="links"><a href="/">Home</a><a href="/kids/ideas" class="nav-on"><img src="/assets/badge_kids.png" alt="">Kids</a><a href="/fit/workout"><img src="/assets/badge_fit.png" alt="">Fit</a><a href="/family"><img src="/assets/badge_family.png" alt="">Family</a></div>
+</div></nav><header class="pagehead"><div class="blob b1"></div><div class="blob b2"></div><div class="wrap" style="position:relative;z-index:1"><a class="crumb" href="/">← He2M home</a><br><span class="tag" style="color:var(--teal-d);display:inline-block;margin-top:18px">He2M Kids</span><h1>Books &amp; screen-free ideas</h1><p>Swipe through our books for kids, then pick your child's age for quick activities you can try today.</p></div></header><section style="padding:10px 0 0"><div class="wrap"><div class="shelf reveal"><div class="track" id="track">
+<div class="slide"><img class="cov" src="/assets/kids-book.jpg" alt="My Year in Pictures & Words"><div><span class="status live">Available now</span><h3>My Year in Pictures &amp; Words</h3><p>A draw-and-write memory journal kids fill in all year long: one drawing page and one writing page for every special moment. Ages 5–7.</p><a class="btn teal" href="https://www.amazon.com/dp/B0HV8GXX45" target="_blank" rel="noopener">Get it on Amazon →</a></div></div>
+<div class="slide"><div class="cov ph" style="background:linear-gradient(160deg,#5b8def,#2f5fc9)"><span style="font-size:15px;opacity:.9">Draw &amp; Write with Pip</span>My Year in Pictures &amp; Words<span style="background:#fff;color:#2f5fc9;border-radius:99px;padding:4px 12px;font-size:14px">Ages 8–11</span></div><div><span class="status soon">Coming soon</span><h3>Pip's journal for big kids</h3><p>The same draw-and-write idea with more writing space and bigger prompts, made for ages 8 to 11.</p></div></div>
+<div class="slide"><div class="cov ph" style="background:linear-gradient(160deg,#ffc23d,#f28a2b)"><span style="font-size:15px;opacity:.9">He2M Kids</span>Coloring Books<span style="background:#fff;color:#c96a14;border-radius:99px;padding:4px 12px;font-size:14px">Ages 3–8</span></div><div><span class="status soon">Coming soon</span><h3>Coloring books</h3><p>Big, friendly pages that small hands can color without frustration, for calm screen-free time.</p></div></div>
+</div><div class="arrows"><button id="prev" aria-label="Previous">←</button><div class="sdots" id="sdots"></div><button id="next" aria-label="Next">→</button></div></div></div></section><!-- KIDS -->
 <section id="kids" style="padding-top:20px">
   <div class="wrap"><div class="tabs reveal" id="ageTabs">
       <button class="on" data-age="a">Ages 3–5</button><button data-age="b">Ages 6–8</button><button data-age="c">Ages 9–10</button>
@@ -256,6 +282,13 @@ const acts=document.getElementById('acts');
 function showAge(k){acts.innerHTML=A[k].map(([i,t,d,m,c])=>`<div class="act"><div class="ico">${i}</div><h4>${t}</h4><p>${d}</p><div class="meta"><span class="chip">${m}</span><span class="chip o">${c}</span></div></div>`).join('');}
 document.querySelectorAll('#ageTabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#ageTabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');showAge(b.dataset.age)});
 showAge('a');
+
+const tr=$('track'),sl=[...tr.children];$('sdots').innerHTML=sl.map(()=>'<i></i>').join('');
+const dots=[...$('sdots').children];let cur=0;
+function go(i){cur=(i+sl.length)%sl.length;tr.scrollTo({left:sl[cur].offsetLeft-tr.offsetLeft,behavior:'smooth'})}
+tr.addEventListener('scroll',()=>{cur=Math.round(tr.scrollLeft/tr.clientWidth);dots.forEach((d,i)=>d.classList.toggle('on',i===cur))});
+dots.forEach((d,i)=>d.onclick=()=>go(i));dots[0].classList.add('on');
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
